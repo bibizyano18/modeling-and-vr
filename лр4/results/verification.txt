@@ -1,0 +1,9 @@
+Depth: min=280.537174, max=317.110337; valid=4624
+PLY: max coordinate error=4.99864261e-10
+OBJ: max coordinate error=4.99864261e-10
+STL: max coordinate error=4.99864261e-10
+LR3 PLY: max coordinate error=3.3568007e-08
+Topology: 4624 vertices, 8978 triangles; all exports match.
+lambert: pixels=211129, mean RGB=131.049
+phong: pixels=211129, mean RGB=134.913
+oren_nayar: pixels=211129, mean RGB=102.656
